@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manastir Ostrog - Turističke Atrakcije</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Crna Gora - Turističke Atrakcije</h1>
+        <nav>
+            <a href="index.html" data-i18n="nav_pocetna">Početna</a>
+            <a href="index.html#atrakcije" data-i18n="nav_atrakcije">Atrakcije</a>
+            <a href="index.html#kontakt" data-i18n="nav_kontakt">Kontakt</a>
+        </nav>
+        <div class="lang-switcher">
+            <button id="lang-dugme">🌐 Translate (<span id="trenutni-jezik">ME</span>)</button>
+            <ul id="lang-dropdown">
+                <li onclick="setLanguage('en')">English</li>
+                <li onclick="setLanguage('ru')">Русский</li>
+                <li onclick="setLanguage('es')">Español</li>
+                <li class="razdelnik"></li>
+                <li onclick="setLanguage('me')">Crnogorski (podrazumevano)</li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="detalji-grad">
+        <h2>Manastir Ostrog</h2>
+        <img src="images/ostrog.jpg" alt="Manastir Ostrog">
+        <p data-i18n="ostrog_intro">Manastir Ostrog je jedno od najznačajnijih pravoslavnih svetilišta na Balkanu, uklesan u strmu liticu planine Ostroška greda na visini od 900 metara.</p>
+
+        <h3 data-i18n="sta_posetiti">Šta posetiti:</h3>
+        <ul>
+            <li data-i18n="ostrog_li1">Gornji manastir - mesto gde su mošti Svetog Vasilija Ostroškog</li>
+            <li data-i18n="ostrog_li2">Donji manastir</li>
+            <li data-i18n="ostrog_li3">Čudotvorni krst uklesan u stenu</li>
+            <li data-i18n="ostrog_li4">Vidikovac sa pogledom na dolinu Bjelopavlića</li>
+        </ul>
+    </section>
+
+    <footer id="kontakt">
+        <p data-i18n="footer_rights">&copy; 2026 Crna Gora Turizam. Sva prava zadržana.</p>
+        <p data-i18n="footer_contact">Kontakt: info@crnagoraturizam.me</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

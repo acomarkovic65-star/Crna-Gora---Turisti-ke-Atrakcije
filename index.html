@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moj prvi sajt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Crna Gora - Turističke Atrakcije</h1>
+        <nav>
+            <a href="#pocetna" data-i18n="nav_pocetna">Početna</a>
+            <a href="#atrakcije" data-i18n="nav_atrakcije">Atrakcije</a>
+            <a href="#kontakt" data-i18n="nav_kontakt">Kontakt</a>
+        </nav>
+
+        <div class="lang-switcher">
+            <button id="lang-dugme">🌐 Translate (<span id="trenutni-jezik">ME</span>)</button>
+            <ul id="lang-dropdown">
+                <li onclick="setLanguage('en')">English</li>
+                <li onclick="setLanguage('ru')">Русский</li>
+                <li onclick="setLanguage('es')">Español</li>
+                <li class="razdelnik"></li>
+                <li onclick="setLanguage('me')">Crnogorski (podrazumevano)</li>
+            </ul>
+        </div>
+    </header>
+
+    <section id="pocetna">
+        <h2 data-i18n="hero_title">Dobrodošli u Crnu Goru</h2>
+        <p data-i18n="hero_text">Otkrijte prelepe plaže, planine i kulturno nasleđe najlepše zemlje na Balkanu.</p>
+    </section>
+
+    <section id="atrakcije">
+        <h2 data-i18n="atrakcije_title">Atrakcije</h2>
+
+        <div class="filteri">
+            <button class="filter-dugme aktivan" data-filter="svi" data-i18n="filter_all">Svi</button>
+            <button class="filter-dugme" data-filter="Kotor">Kotor</button>
+            <button class="filter-dugme" data-filter="Budva">Budva</button>
+            <button class="filter-dugme" data-filter="Žabljak">Žabljak</button>
+            <button class="filter-dugme" data-filter="Nikšić">Nikšić</button>
+        </div>
+
+        <div class="grid-atrakcije">
+
+            <a href="kotor.html" class="kartica-link" data-grad="Kotor">
+                <article class="kartica">
+                    <img src="images/kotor.jpg" alt="Kotor">
+                    <h3>Kotor</h3>
+                    <p><strong data-i18n="label_grad">Grad:</strong> Kotor</p>
+                    <p><strong data-i18n="label_vreme">Najbolje vreme za posetu:</strong> Maj - Oktobar</p>
+                    <p data-i18n="kotor_desc">Srednjovekovni grad upisan na UNESCO listu svetske baštine, smešten u Boki Kotorskoj.</p>
+                </article>
+            </a>
+
+            <a href="budva.html" class="kartica-link" data-grad="Budva">
+                <article class="kartica">
+                    <img src="images/budva.jpg" alt="Budva">
+                    <h3>Budva</h3>
+                    <p><strong data-i18n="label_grad">Grad:</strong> Budva</p>
+                    <p><strong data-i18n="label_vreme">Najbolje vreme za posetu:</strong> Jun - Septembar</p>
+                    <p data-i18n="budva_desc">Poznata po prelepim plažama i živahnom noćnom životu, jedna od najposećenijih destinacija.</p>
+                </article>
+            </a>
+
+            <a href="durmitor.html" class="kartica-link" data-grad="Žabljak">
+                <article class="kartica">
+                    <img src="images/durmitor.jpg" alt="Durmitor">
+                    <h3>Durmitor</h3>
+                    <p><strong data-i18n="label_grad">Grad:</strong> Žabljak</p>
+                    <p><strong data-i18n="label_vreme">Najbolje vreme za posetu:</strong> Jun - Septembar</p>
+                    <p data-i18n="durmitor_desc">Nacionalni park sa prelepim planinskim vrhovima, jezerima i mogućnostima za planinarenje.</p>
+                </article>
+            </a>
+
+            <a href="ostrog.html" class="kartica-link" data-grad="Nikšić">
+                <article class="kartica">
+                    <img src="images/ostrog.jpg" alt="Ostrog">
+                    <h3>Manastir Ostrog</h3>
+                    <p><strong data-i18n="label_grad">Grad:</strong> Nikšić</p>
+                    <p><strong data-i18n="label_vreme">Najbolje vreme za posetu:</strong> Tokom cele godine</p>
+                    <p data-i18n="ostrog_desc">Jedno od najznačajnijih hodočasničkih mesta, manastir uklesan u liticu planine.</p>
+                </article>
+            </a>
+
+        </div>
+    </section>
+
+    <footer id="kontakt">
+        <p data-i18n="footer_rights">&copy; 2026 Crna Gora Turizam. Sva prava zadržana.</p>
+        <p data-i18n="footer_contact">Kontakt: info@crnagoraturizam.me</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
